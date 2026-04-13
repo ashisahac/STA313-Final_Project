@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Education & Job Outcomes in Ontario</title>
+
+<style>
+/* ---- GLOBAL ---- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  background: #f7f9fc;
+  color: #1a1a1a;
+  scroll-behavior: smooth;
+}
+
+/* ---- NAVBAR ---- */
+nav {
+  position: sticky;
+  top: 0;
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1D3557;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #457B9D;
+}
+
+/* ---- HERO ---- */
+header {
+  background: linear-gradient(135deg, #1D3557, #457B9D);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: auto;
+  opacity: 0.9;
+}
+
+.cta {
+  margin-top: 30px;
+}
+
+.cta a {
+  background: white;
+  color: #1D3557;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ---- SECTIONS ---- */
+section {
+  padding: 70px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  border-left: 5px solid #457B9D;
+  padding-left: 10px;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  flex: 1;
+  min-width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ---- DASHBOARD ---- */
+iframe {
+  width: 100%;
+  height: 520px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ---- HIGHLIGHT BOX ---- */
+.highlight {
+  background: #eaf4ff;
+  padding: 15px;
+  border-left: 4px solid #457B9D;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background: #1D3557;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* ---- ANIMATION ---- */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#problem">Problem</a>
+  <a href="#solution">Dashboard</a>
+  <a href="#insights">Insights</a>
+  <a href="#process">Design</a>
+</nav>
+
+<!-- HERO -->
+<header>
+  <h1>Education’s Impact on Job Opportunities</h1>
+  <p>
+    Explore how different fields of study influence earnings and job quality
+    across Ontario.
+  </p>
+  <div class="cta">
+    <a href="#solution">Explore Dashboard ↓</a>
+  </div>
+</header>
+
+<!-- PROBLEM -->
+<section id="problem" class="fade">
+  <h2>The Problem</h2>
+  <div class="grid">
+    <div class="card">Outcomes vary significantly across fields</div>
+    <div class="card">Students lack clear labour market insights</div>
+    <div class="card">Existing data is fragmented and hard to interpret</div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="fade">
+  <h2>Why It Matters</h2>
+  <ul>
+    <li>Impacts career and education decisions</li>
+    <li>Influences long-term income and job satisfaction</li>
+    <li>Important for both domestic and international students</li>
+  </ul>
+</section>
+
+<!-- QUESTIONS -->
+<section class="fade">
+  <h2>What Can You Explore?</h2>
+  <ul>
+    <li>Which fields have the highest earnings?</li>
+    <li>How have outcomes changed over time?</li>
+    <li>Do higher earnings correlate with better job quality?</li>
+  </ul>
+</section>
+
+<!-- DASHBOARD -->
+<section id="solution" class="fade">
+  <h2>Interactive Dashboard</h2>
+
+  <div class="highlight">
+    <strong>How to use:</strong>
+    <ul>
+      <li>Select a field using the dropdown</li>
+      <li>Compare earnings on the left</li>
+      <li>Analyze job outcomes on the right</li>
+    </ul>
+  </div>
+
+  <iframe src="https://charlizenancoo.shinyapps.io/Ash313/"></iframe>
+
+</section>
+
+<!-- SECOND VISUAL -->
+<section class="fade">
+  <h2>Geographic Distribution</h2>
+  <iframe src="https://charlizenancoo.shinyapps.io/Char313/"></iframe>
+</section>
+
+<!-- INSIGHTS -->
+<section id="insights" class="fade">
+  <h2>Key Insights</h2>
+  <ul>
+    <li>STEM and Health fields have the highest earnings</li>
+    <li>Employment does not guarantee job-field alignment</li>
+    <li>Earnings increased between 2015 and 2020</li>
+    <li>Job satisfaction varies significantly across fields</li>
+  </ul>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="fade">
+  <h2>Design Approach</h2>
+  <p>
+    This project integrates multiple labour market indicators into coordinated views.
+    A dumbbell plot highlights earnings changes over time, while grouped bar charts
+    allow comparison of employment outcomes. Interaction is designed to support
+    focused exploration while maintaining overall context.
+  </p>
+</section>
+
+<!-- LIMITATIONS -->
+<section class="fade">
+  <h2>Limitations</h2>
+  <ul>
+    <li>Aggregated data may hide variability</li>
+    <li>Limited time range</li>
+    <li>Focused on Ontario bachelor’s graduates</li>
+  </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Group 7 — Puente Cavazos • Flores • Isahac • Nancoo • Dhir</p>
+</footer>
+
+<!-- SCRIPT FOR ANIMATIONS -->
+<script>
+const faders = document.querySelectorAll('.fade');
+
+const appearOptions = {
+  threshold: 0.2
+};
+
+const appearOnScroll = new IntersectionObserver(function(entries) {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('show');
+  });
+}, appearOptions);
+
+faders.forEach(fader => {
+  appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>
